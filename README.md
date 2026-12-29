@@ -123,3 +123,11 @@ This project demonstrates the integration of embedded hardware, radar-based huma
 ---
 
 **Developed as an embedded systems and hardware-software integration project.**
+
+## License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of this software, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
